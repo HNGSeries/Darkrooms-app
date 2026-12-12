@@ -5,7 +5,7 @@
 <p align="center">
   <a href="../../releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/HNGSeries/Darkrooms-app?style=for-the-badge&label=Darkrooms&color=eca834&labelColor=181614"></a>
   <img alt="Windows · macOS" src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS-181614?style=for-the-badge">
-  <a href="https://github.com/HNGSeries/mfilm-canon-film-simulation"><img alt="For M-Film" src="https://img.shields.io/badge/for-M--Film-eca834?style=for-the-badge&labelColor=181614"></a>
+  <a href="https://github.com/HNGSeries/mfilm-canon-film-simulation"><img alt="For M-Film and other cameras" src="https://img.shields.io/badge/for-M--Film%20and%20other%20cameras-eca834?style=for-the-badge&labelColor=181614"></a>
 </p>
 
 <h3 align="center">
