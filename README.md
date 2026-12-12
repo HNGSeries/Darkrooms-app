@@ -20,7 +20,7 @@
 <br>
 
 <p align="center">
-  <img src=".github/assets/screenshot.png" alt="Darkrooms waiting for the camera" width="88%">
+  <img src=".github/assets/screenshot.png" alt="Darkrooms' first page: waiting for your camera, with a choice of Canon + M-Film, Canon, Sony, Nikon, Olympus / OM System, Panasonic Lumix or another camera" width="88%">
 </p>
 
 <br>
@@ -31,12 +31,31 @@
 a film camera: load a roll, shoot it, develop it. The camera can develop a roll by itself, slowly and at a smaller size.
 Darkrooms does it on your computer, fast and at full size.
 
+It isn't only for M-Film. Darkrooms 0.3.1 also develops RAW files from a Canon without M-Film, Sony, Nikon,
+Olympus / OM System, Panasonic Lumix and other cameras: you load their rolls by hand.
+
 - **Every roll, found by itself.** Plug the camera in with its USB cable, or put its card in a reader. Darkrooms lists each roll: its film and its frames.
+- **Other cameras too.** A Canon without M-Film, Sony, Nikon, Olympus / OM System, Panasonic Lumix, and other cameras with DNG, PEF or RWL files: open the card or a folder, pick a film and up to 36 photos, and the roll waits until you develop it.
 - **Full resolution.** Each frame is developed from the whole RAW: 5184 × 3456 on an 18 MP camera, every pixel.
 - **The camera's own colours.** Darkrooms develops as the camera's darkroom does and reads the same colour tables, so a roll comes out the same in both. 68 film stocks.
 - **Prints, filed like a lab would.** One folder per roll, named as the camera names it (`Sep0906 Portra400`), with a contact sheet.
 - **Keeps itself up to date.** When a new version is out it says so, shows what's new, and installs it with one click.
 - **Private.** Your pictures never leave your computer.
+
+## Cameras and files
+
+| Camera | RAW files |
+|---|---|
+| Canon with M-Film | CR2, rolls found by themselves |
+| Canon | CR2, CR3 |
+| Sony | ARW |
+| Nikon | NEF |
+| Olympus / OM System | ORF |
+| Panasonic Lumix | RW2 |
+| Another camera | DNG, PEF, RWL (Leica, Pentax, Ricoh and others) |
+
+Not yet: Fujifilm RAF. sRAW and mRAW can't be developed: set Image quality to RAW.
+Rolls you load by hand stay until you unload them, up to 500 at once.
 
 ## Download
 
@@ -44,14 +63,16 @@ Get the newest build from **[Releases](../../releases/latest)**. Pick the file f
 
 | Your computer | File | How to open it |
 |---|---|---|
-| **Windows 10 / 11** | `Darkrooms-windows-x64.zip` | Unzip, open the `Darkrooms` folder, run `Darkrooms.exe` (the orange icon: Windows often shows it as just `Darkrooms`, without `.exe`). |
-| **Mac with Apple silicon** (M1 and later) | `Darkrooms-macos-apple-silicon.zip` | Unzip, drag `Darkrooms.app` to Applications and open it. |
-| **Mac with Intel** | `Darkrooms-macos-intel.zip` | Same. |
+| **Windows 10 / 11** | `Darkrooms-windows-x64-setup.exe` | Run it. It installs Darkrooms for you alone, with no administrator password, and adds it to the Start menu. |
+| **Mac with Apple silicon** (M1 and later) | `Darkrooms-macos-apple-silicon.dmg` | Open it and drag `Darkrooms` onto `Applications`. |
+| **Mac with Intel** | `Darkrooms-macos-intel.dmg` | Same. |
 
-About 45 MB for Windows and 30 MB for a Mac.
+Macs need macOS 12 Monterey or newer (Apple silicon: 12.3 or newer).
+The `.zip` files are the same program without an installer: unzip and run.
 
 **The first time it opens.** Darkrooms isn't signed with Microsoft or Apple yet, so your computer asks first.
-**Windows:** *More info* → *Run anyway*. **Mac:** *System Settings → Privacy & Security*, scroll down, *Open Anyway*
+**Windows:** *More info* → *Run anyway*. On Windows 11 with Smart App Control on, Windows blocks Darkrooms and there is
+no way past it for one program, until Darkrooms is signed. **Mac:** *System Settings → Privacy & Security*, scroll down, *Open Anyway*
 (macOS 14 and older: right-click the app → *Open*); if it still won't open,
 `xattr -dr com.apple.quarantine "/Applications/Darkrooms.app"`. Windows Security has called Darkrooms 0.1.1 a trojan
 (`Trojan:Win32/Bearfoos.B!ml`), a guess of its machine-learning model that has been reported to Microsoft as wrong ([M-Film#152](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/152)).
@@ -63,7 +84,7 @@ click. Keep it somewhere you can write to (on a Mac, in Applications).
 
 | | Free | Darkrooms Full |
 |---|---|---|
-| Rolls a day | 1, of up to 36 frames (the same roll again that day doesn't count) | as many as you like |
+| Rolls a day | 2, of up to 36 frames each, counted when developed (the same roll again that day doesn't count, nor does a roll that printed nothing) | as many as you like, of up to 36 frames each |
 | Every film, full size, EXIF, contact sheets | ✓ | ✓ |
 | *Fast*: every core at once | | ✓ |
 | Price | free, with a Google account | **US$2.99 a month** or **US$14.99 once** (checkout shows your currency), updates included |
