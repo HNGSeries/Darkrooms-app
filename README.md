@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.png" alt="Darkrooms: the film lab for M-Film rolls, on your computer" width="100%">
+  <img src=".github/assets/banner.png" alt="Darkrooms: the film lab for your camera, on your computer" width="100%">
 </p>
 
 <p align="center">
@@ -86,7 +86,7 @@ click. Keep it somewhere you can write to (on a Mac, in Applications).
 |---|---|---|
 | Rolls a day | 2, of up to 36 frames each, counted when developed (the same roll again that day doesn't count, nor does a roll that printed nothing) | as many as you like, of up to 36 frames each |
 | Every film, full size, EXIF, contact sheets | ✓ | ✓ |
-| *Fast*: every core at once | | ✓ |
+| *Fast*: every core but one | | ✓ |
 | Price | free, with a Google account | **US$2.99 a month** or **US$14.99 once** (checkout shows your currency), updates included |
 
 The camera's own darkroom stays free and unlimited. Darkrooms goes with your **Google account**: no key to type in or keep.
